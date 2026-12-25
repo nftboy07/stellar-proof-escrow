@@ -1,0 +1,9 @@
+/target
+# Stellar CLI identities / key material — never commit keys
+.stellar-config/
+*.toml.bak
+.env
+.env.*
+!/.env.example
+# Local demo state (public keys live in deployment.json instead)
+demo-state.json
